@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Softura | The Intelligence Layer of Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Softura<span>.</span></div>
+            <div class="nav-right">
+                <div class="nav-links">
+                    <a href="#services">Architecture</a>
+                    <a href="#lab">The Lab</a>
+                    <a href="#roadmap">Process</a>
+                </div>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <span class="sun">☀️</span>
+                    <span class="moon">🌙</span>
+                </button>
+                <a href="https://www.facebook.com/profile.php?id=61587344704887" class="btn-primary">Connect Hub</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">Next-Gen Automation Studio</div>
+                <h1>Software that <span class="text-gradient">Thinks</span>.</h1>
+                <p>We build the intelligence layer for your business. Custom apps, seamless automation, and clean-code
+                    architecture.</p>
+                <div class="hero-btns">
+                    <a href="https://www.facebook.com/profile.php?id=61587344704887" class="btn-main">Start Your
+                        Build</a>
+                    <a href="#lab" class="btn-secondary">Enter The Lab</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="mesh-container">
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="lab" class="logic-lab">
+        <div class="container">
+            <div class="lab-card">
+                <div class="lab-header">
+                    <h3>The Softura Logic Lab</h3>
+                    <p>Experience how we rethink automation.</p>
+                </div>
+                <div class="lab-body">
+                    <input type="text" id="logic-input"
+                        placeholder="Enter a messy task (e.g., 'Copying data from emails to sheets')">
+                    <button onclick="runSofturaLogic()" id="run-btn">Engineer Solution</button>
+                </div>
+                <div id="logic-output" class="hidden">
+                    <div class="logic-step"><span>01</span> Analyzing Workflow Architecture...</div>
+                    <div class="logic-step"><span>02</span> Injecting AI Intelligence Layer...</div>
+                    <div class="logic-step"><span>03</span> Final Result: <strong>100% Automated.</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Vibe</h2>
+                <p>Engineering precision into every line of code.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card reveal">
+                    <div class="icon">💻</div>
+                    <h3>App Infrastructure</h3>
+                    <p>Scalable web applications built with modern frameworks and robust security.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon">🤖</div>
+                    <h3>Workflows</h3>
+                    <p>Intelligent API integrations that connect your tools into a single ecosystem.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon">✨</div>
+                    <h3>AI Strategy</h3>
+                    <p>Custom LLM implementations that bring ChatGPT-level intelligence to your private data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap" class="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Roadmap</h2>
+                <p>How we build the future for our clients.</p>
+            </div>
+            <div class="roadmap-grid">
+                <div class="road-step">
+                    <h4>01 Audit</h4>
+                    <p>We find the friction in your current tech stack.</p>
+                </div>
+                <div class="road-step">
+                    <h4>02 Design</h4>
+                    <p>Architecture that anticipates growth.</p>
+                </div>
+                <div class="road-step">
+                    <h4>03 Build</h4>
+                    <p>Development with high-density clean code.</p>
+                </div>
+                <div class="road-step">
+                    <h4>04 Scale</h4>
+                    <p>Deployment and 24/7 automation health monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Softura. Developed for the Future.</p>
+            <div class="footer-links">
+                <a href="https://softuralabs.netlify.app">Softura Labs</a>
+                <a href="https://softuralab.netlify.app">Resource Center</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
